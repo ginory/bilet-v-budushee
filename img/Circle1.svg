@@ -1,0 +1,30 @@
+<svg width="99" height="99" viewBox="0 0 99 99" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<use xlink:href="#stroke0_253_14" fill="url(#paint0_radial_253_14)"/>
+<use xlink:href="#stroke0_253_14" fill="url(#paint1_linear_253_14)"/>
+<use xlink:href="#stroke0_253_14" fill="url(#paint2_radial_253_14)"/>
+<use xlink:href="#stroke0_253_14" fill="url(#paint3_radial_253_14)"/>
+<use xlink:href="#stroke0_253_14" fill="url(#paint4_radial_253_14)"/>
+<defs>
+<radialGradient id="paint0_radial_253_14" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(78.3217 23.8385) rotate(130.168) scale(98.1991 98.1991)">
+<stop offset="0.232" stop-color="#FE9526"/>
+<stop offset="1" stop-color="#EE9E4A"/>
+</radialGradient>
+<linearGradient id="paint1_linear_253_14" x1="49.4364" y1="0" x2="49.4364" y2="22.9531" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FFAA51"/>
+<stop offset="1" stop-color="#FFAA51" stop-opacity="0"/>
+</linearGradient>
+<radialGradient id="paint2_radial_253_14" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(80.0829 30.8966) rotate(136.38) scale(51.8271 55.8502)">
+<stop offset="0.179" stop-color="#53D86A"/>
+<stop offset="1" stop-color="#FFA444" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="paint3_radial_253_14" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(65.2987 49.4375) rotate(180) scale(67.9766 70.625)">
+<stop offset="0.62" stop-color="#E79A49" stop-opacity="0"/>
+<stop offset="0.951" stop-color="#167FFC"/>
+</radialGradient>
+<radialGradient id="paint4_radial_253_14" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(49.4364 24.7187) rotate(90) scale(74.1562 82.3516)">
+<stop offset="0.863" stop-color="#EE9F4C" stop-opacity="0"/>
+<stop offset="1" stop-color="#595BD4"/>
+</radialGradient>
+<path id="stroke0_253_14" d="M98.8749 49.4375C98.8749 76.7411 76.7411 98.875 49.4374 98.875C22.1339 98.875 0 76.7411 0 49.4375C0 22.1339 22.1339 0 49.4374 0C76.7411 0 98.8749 22.1339 98.8749 49.4375Z"/>
+</defs>
+</svg>
