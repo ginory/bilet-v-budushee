@@ -39,7 +39,7 @@ body {
     --font-special: "PT Serif", serif;
 }
 
-/* 62.5% от 16px = 10px: 1rem равен 10px для удобного масштабирования по макету */
+/* 62.5% от 16px = 10px: 1rem равен 10px для удобного масштабирования */
 html {
     font-size: 62.5%;
     scroll-behavior: smooth;
